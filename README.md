@@ -51,6 +51,18 @@ token_client.transfer(&user, &env.current_contract_address(), &fee);
 
 ---
 
+## 🔗 Smart Contract Deployment
+
+The contract has been deployed on Stellar Testnet (Soroban).
+
+* **Network**: Stellar Testnet
+* **Contract ID**: `CBJEFWVYOG6QPM6PRK53B5TP3I53KQGLMVN3XUEHZMJKZ5PNCDJYWFH6`
+* **Explorer**: https://stellar.expert/explorer/testnet/contract/CBJEFWVYOG6QPM6PRK53B5TP3I53KQGLMVN3XUEHZMJKZ5PNCDJYWFH6
+
+You can use the explorer link to verify and interact with the deployed contract.
+
+---
+
 ## 🛠️ Tech Stack
 
 * Rust (`#![no_std]`)
